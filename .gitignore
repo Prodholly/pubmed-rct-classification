@@ -12,3 +12,6 @@ notebooks/data/
 # Course deliverables
 create_presentation.py
 presentation.pptx
+
+# Excluded notebooks
+notebooks/05_distilbert.ipynb

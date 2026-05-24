@@ -320,14 +320,14 @@ The LSTM's gating and bidirectionality give it immediate advantages, as it alrea
 
 ```
 pubmed-rct-classification/
-├── config.py                        # Single source of truth for all hyperparameters
+├── config.py
 ├── requirements.txt
 ├── notebooks/
-│   ├── 01_eda.ipynb                 # Data loading + EDA plots
-│   ├── 02_baseline.ipynb            # TF-IDF + LR baseline + C sweep
-│   ├── 03_mlp.ipynb                 # MLP classifier
-│   ├── 04_rnn_lstm.ipynb            # Vanilla RNN and Bidirectional LSTM
-│   ├── 06_comparison.ipynb          # Final metrics, confusion matrices, comparison plots
+│   ├── 01_eda.ipynb
+│   ├── 02_baseline.ipynb
+│   ├── 03_mlp.ipynb
+│   ├── 04_rnn_lstm.ipynb
+│   ├── 06_comparison.ipynb
 │   └── outputs/
 │       ├── figures/
 │       │   ├── class_distribution.png
@@ -347,10 +347,10 @@ pubmed-rct-classification/
 │           ├── history_rnn.json
 │           └── history_lstm.json
 ├── src/
-│   ├── data_utils.py                # Vocab, Dataset classes, DataLoaders
-│   ├── train_utils.py               # Training loop, evaluation, plot_curves
-│   └── metrics_utils.py             # Predictions, confusion matrices, logging
-└── data/                            # HuggingFace cache (auto-populated on first run)
+│   ├── data_utils.py
+│   ├── train_utils.py
+│   └── metrics_utils.py
+└── data/
 ```
 
 ---
