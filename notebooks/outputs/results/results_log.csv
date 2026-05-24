@@ -1,0 +1,5 @@
+model,val_accuracy,test_accuracy,val_f1_macro,test_f1_macro,parameters,notes
+TF-IDF + LR,0.8215,0.8142,0.7513,0.7436,,best sweep C=1.0
+MLP,0.8217,0.8125,0.7514,0.7418,656901.0,"embed_dim=64, max_len=128, lr=0.001"
+RNN,0.3782,0.3714,0.1782,0.1745,665477.0,"vanilla rnn, hidden_dim=128"
+LSTM,0.8289,0.8226,0.7615,0.7563,839941.0,"bidirectional lstm, hidden_dim=128"

@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# HuggingFace dataset cache (auto-downloaded on first run)
+notebooks/data/
+
+# Course deliverables
+create_presentation.py
+presentation.pptx
